@@ -69,6 +69,20 @@ everything outside the task is refused before any secret moves.
 Run `python examples/token_broker_demo.py`, or read the walkthrough
 in [docs/token-broker-demo.md](docs/token-broker-demo.md).
 
+## Intent-bound token demo
+
+A lease says an agent may use a tool. It does not say how much,
+for what, or to whom, and for a payment-style tool those arguments
+are the whole risk. The intent demo fixes that in the spirit of
+RFC 9396: a signed token names one exact invoice, the pay action,
+a 250.00 USD limit, and one payee, and a fake payment tool checks
+the actual request against the token before it acts. A bigger
+amount, a different invoice, a different payee, a refund, a second
+spend, and a spend after expiry are each refused with the mismatch
+named. No real money exists in the demo. Run
+`python examples/intent_bound_demo.py`, or read the walkthrough
+in [docs/intent-bound-tokens.md](docs/intent-bound-tokens.md).
+
 ## Policy packs
 
 Copy-paste starting points for the roles I keep writing by hand: a
