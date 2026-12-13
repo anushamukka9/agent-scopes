@@ -22,19 +22,31 @@ from agent_scopes.broker import (
     ScopeMismatch,
     UnknownLease,
 )
+from agent_scopes.intent import (
+    AuthorizationDetail,
+    IntentDecision,
+    IntentDenied,
+    IntentIssuer,
+    IntentRequest,
+)
 from agent_scopes.policy import Policy, PolicyError, PolicyRule
 from agent_scopes.store import LeaseStore
 
-__version__ = "0.2.0"
+__version__ = "0.3.0"
 
 __all__ = [
     "AgentScopesError",
     "AuditEvent",
+    "AuthorizationDetail",
     "BackendError",
     "BackendResult",
     "Broker",
     "EnvFileBackend",
     "InMemoryBackend",
+    "IntentDecision",
+    "IntentDenied",
+    "IntentIssuer",
+    "IntentRequest",
     "Lease",
     "LeaseExpired",
     "LeaseRevoked",

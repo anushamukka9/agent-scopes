@@ -30,7 +30,9 @@ the hard way.
 - **Policy is allow-list matching, not a policy language.** Globs,
   action lists, TTL caps. No conditions on arguments, time windows,
   or approval state. That is agent-policy-kit's job; this broker
-  deliberately stays small.
+  deliberately stays small. Intent tokens (docs/intent-bound-tokens.md)
+  do bind arguments, amount, resource, and target for one action,
+  but only when the tool gateway calls authorize() before acting.
 - **Revocation of a redeemed secret is best-effort.** Once a secret
   has been handed to a tool, the broker cannot unhand it. Vault
   revoke kills the credential at the source; an env-file secret is
