@@ -22,6 +22,19 @@ from agent_scopes.broker import (
     ScopeMismatch,
     UnknownLease,
 )
+from agent_scopes.credential_broker import (
+    BrokerResult,
+    CredentialBroker,
+    CredentialBrokerError,
+    DictKeychain,
+    Preset,
+    PresetDenied,
+    PresetRegistry,
+    SystemKeychain,
+    UnknownPreset,
+    contains_secret,
+    redact_text,
+)
 from agent_scopes.intent import (
     AuthorizationDetail,
     IntentDecision,
@@ -32,7 +45,7 @@ from agent_scopes.intent import (
 from agent_scopes.policy import Policy, PolicyError, PolicyRule
 from agent_scopes.store import LeaseStore
 
-__version__ = "0.3.0"
+__version__ = "0.4.0"
 
 __all__ = [
     "AgentScopesError",
@@ -41,6 +54,10 @@ __all__ = [
     "BackendError",
     "BackendResult",
     "Broker",
+    "BrokerResult",
+    "CredentialBroker",
+    "CredentialBrokerError",
+    "DictKeychain",
     "EnvFileBackend",
     "InMemoryBackend",
     "IntentDecision",
@@ -55,7 +72,14 @@ __all__ = [
     "PolicyDenied",
     "PolicyError",
     "PolicyRule",
+    "Preset",
+    "PresetDenied",
+    "PresetRegistry",
     "ScopeMismatch",
+    "SystemKeychain",
     "UnknownLease",
+    "UnknownPreset",
     "VaultBackend",
+    "contains_secret",
+    "redact_text",
 ]
