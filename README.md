@@ -83,6 +83,19 @@ named. No real money exists in the demo. Run
 `python examples/intent_bound_demo.py`, or read the walkthrough
 in [docs/intent-bound-tokens.md](docs/intent-bound-tokens.md).
 
+## Credential broker example
+
+A lease keeps a secret short-lived. This example keeps a long-lived
+secret out of the agent context entirely, in the local broker
+pattern tools like MCP-Warden made popular: the agent calls a named
+preset, the broker fetches the credential from the OS keychain and
+injects it into the tool call server-side, and only the tool result
+comes back. A tool that echoes its own credential gets that line
+redacted first, and every run logs the proof line: redaction check,
+secret in agent context, no. Run
+`python examples/credential_broker_demo.py`, or read the walkthrough
+in [docs/credential-broker.md](docs/credential-broker.md).
+
 ## Policy packs
 
 Copy-paste starting points for the roles I keep writing by hand: a
